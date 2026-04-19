@@ -68,6 +68,7 @@ npm start
 
 If `OPENAI_API_KEY` is missing, the UI shows a setup message and does not generate fake AI output.
 
+
 Persistent AI outputs are stored in `data/sahaaya.db` for the current local build, which is ignored by Git. Evidence upload support is intentionally small for the MVP: `.txt`, `.pdf`, `.png`, `.jpg`, `.jpeg`, and `.webp`, with `5 MB` per file and `10 MB` per request.
 
 ## Quality Checks
@@ -94,3 +95,27 @@ This builds the React app, checks JavaScript syntax, validates AI/server routes,
 - Move campaign, organization, review, contribution, pledge, and satisfaction data into a backend database.
 - Add authentication and role-based access for funders, NGOs, and admins.
 - Connect document uploads, PAN/bank validation, reference checks, and admin audit logs.
+
+## Platform Walkthrough
+- Landing Page
+<img width="1512" height="958" alt="image" src="https://github.com/user-attachments/assets/2392c878-0552-4734-a0f9-c3a74b362390" />
+
+<img width="1633" height="892" alt="image" src="https://github.com/user-attachments/assets/3e02f085-39c0-43d3-83ac-9814b99f7907" />
+
+- Lending/Donating Money
+<img width="1621" height="902" alt="image" src="https://github.com/user-attachments/assets/70b5c4a8-84f3-4fbd-a120-81ffe72281c9" />
+
+- Social Enterprises Onboarding with AI Document checker
+<img width="1637" height="893" alt="image" src="https://github.com/user-attachments/assets/38acef5e-5d37-48c9-b65e-6cb070c9259b" />
+
+- Admin Dashboard for Human Review which have low confidence score by AI
+<img width="1713" height="948" alt="image" src="https://github.com/user-attachments/assets/44040762-9be5-42c6-a9fb-68ff28c68d37" />
+
+- Survey Forms generator for Social Enterpirses
+<img width="1622" height="902" alt="image" src="https://github.com/user-attachments/assets/4d157d97-a77f-4c81-b74c-476c314821a1" />
+
+- FAQ Section to build more trust
+<img width="1720" height="947" alt="image" src="https://github.com/user-attachments/assets/030f750a-7f6a-4c93-b583-a9348d2831a9" />
+
+- AI Chatbot for website navigation
+<img width="468" height="782" alt="image" src="https://github.com/user-attachments/assets/ed9579ca-6c3d-4e60-9226-42a13e147eed" />
